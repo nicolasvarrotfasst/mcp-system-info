@@ -1,0 +1,42 @@
+{
+  "name": "mcp-system-info",
+  "version": "1.0.0",
+  "description": "MCP server that provides system information and public IP lookup for Claude Code",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-system-info": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "claude-code",
+    "system-info",
+    "ip-lookup"
+  ],
+  "author": "Nicolas Varrot",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MarlburroW/mcp-system-info.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MarlburroW/mcp-system-info/issues"
+  },
+  "homepage": "https://github.com/MarlburroW/mcp-system-info#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.7.9",
+    "os": "^0.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.11",
+    "typescript": "^5.7.2"
+  }
+}
